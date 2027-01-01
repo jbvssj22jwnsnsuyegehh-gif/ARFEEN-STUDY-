@@ -1,0 +1,9 @@
+{
+  "name": "আমার বিজ্ঞান সাথী",
+  "short_name": "বিজ্ঞান সাথী",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#faf6fc",
+  "theme_color": "#8965ad",
+  "description": "Class 9 Science-এর বাংলা পড়াশোনার সহায়ক অ্যাপ"
+}
